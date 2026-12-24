@@ -121,7 +121,7 @@ test = [
 # https://docs.sglang.io/platforms/ascend_npu.html
 srt_npu = []
 all_npu = ["sglang[diffusion]"]
-dev_npu = ["sglang[all_npu]", "sglang[test]"]
+dev_npu = ["sglang[all_npu]", "sglang[test]", "sglang[tracing]"]
 
 [project.urls]
 "Homepage" = "https://github.com/sgl-project/sglang"
